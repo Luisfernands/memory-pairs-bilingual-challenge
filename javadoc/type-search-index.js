@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"memorypairs.modelo","l":"Carta"},{"p":"memorypairs.modelo","l":"EstadoJuego"},{"p":"memorypairs.modelo","l":"Partida"},{"p":"memorypairs.modelo","l":"Tablero"}];updateSearchResults();

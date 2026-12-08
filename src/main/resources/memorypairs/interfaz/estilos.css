@@ -1,0 +1,25 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #f3f7fb;
+}
+.marco { -fx-padding: 20px; -fx-background-color: #f3f7fb; }
+.cabecera { -fx-background-color: #183b57; -fx-padding: 24px 30px; -fx-background-radius: 16px 16px 0 0; }
+.titulo { -fx-text-fill: white; -fx-font-size: 23px; -fx-font-weight: bold; }
+.informacion { -fx-background-color: white; -fx-padding: 23px 28px; }
+.rotulo-dato { -fx-text-fill: #657b8d; -fx-font-size: 13px; }
+.valor-dato { -fx-text-fill: #1a415d; -fx-font-size: 20px; -fx-font-weight: bold; }
+.centro { -fx-background-color: white; -fx-padding: 15px 24px 25px; }
+.lateral { -fx-border-color: #c6d7e3; -fx-border-width: 0 0 0 1px; -fx-padding: 18px 8px 18px 25px; }
+.lateral .label { -fx-text-fill: #425f73; }
+.titulo-control { -fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: #183b57 !important; }
+.valor-lateral { -fx-font-weight: bold; -fx-font-size: 20px; -fx-text-fill: #183b57 !important; }
+.carta { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-alignment: center; -fx-wrap-text: true; -fx-border-color: #95b8ce; -fx-border-width: 2px; -fx-border-radius: 10px; -fx-background-radius: 10px; -fx-cursor: hand; }
+.carta-oculta { -fx-background-color: #f0f6fa; -fx-text-fill: #1f5e83; }
+.carta-descubierta { -fx-background-color: #d8edf8; -fx-text-fill: #173d57; }
+.carta-correcta { -fx-background-color: #d8f0df; -fx-border-color: #70b48b; -fx-text-fill: #205a38; }
+.carta:disabled { -fx-opacity: 1.0; }
+.boton-principal { -fx-background-color: #2377a7; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 13px; -fx-background-radius: 9px; -fx-cursor: hand; }
+.boton-secundario { -fx-background-color: #eef5fa; -fx-border-color: #9db8ca; -fx-border-radius: 9px; -fx-background-radius: 9px; -fx-text-fill: #183b57; -fx-font-weight: bold; -fx-padding: 12px; -fx-cursor: hand; }
+.pie { -fx-background-color: white; -fx-padding: 18px 30px; -fx-background-radius: 0 0 16px 16px; -fx-border-color: #e5edf3; -fx-border-width: 1px 0 0 0; }
+.estado { -fx-text-fill: #375d75; -fx-font-size: 15px; }
